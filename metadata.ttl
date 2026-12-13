@@ -33,6 +33,7 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasCurator acdhi:mcarloni;
     acdh:hasContact <https://d-nb.info/gnd/104293357X>;
     acdh:hasMetadataCreator <https://d-nb.info/gnd/1103248715>;
+    acdh:hasEditor <https://d-nb.info/gnd/104293357X>;
     acdh:hasOwner <https://d-nb.info/gnd/104293357X>;
     acdh:hasRightsHolder acdhi:none;
     acdh:hasLicensor <https://d-nb.info/gnd/104293357X>;
