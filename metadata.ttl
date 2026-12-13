@@ -7,18 +7,6 @@
 <https://d-nb.info/gnd/104293357X> a acdh:Organisation;
     acdh:hasTitle "Österreichische Akademie der Wissenschaften. BAS:IS"@und;
     acdh:hasIdentifier <https://d-nb.info/gnd/104293357X>.
-<https://d-nb.info/gnd/1103248715> a acdh:Person;
-    acdh:hasTitle "Krexhammer, Andreas"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/1103248715>.
-<https://d-nb.info/gnd/137349580> a acdh:Person;
-    acdh:hasTitle "Holzer, Gerhard"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/137349580>.
-<https://d-nb.info/gnd/1125127139> a acdh:Person;
-    acdh:hasTitle "Svatek, Petra"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/1125127139>.
-<https://d-nb.info/gnd/1322686947> a acdh:Person;
-    acdh:hasTitle "Reger, David"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/1322686947>.
 <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719> a acdh:Collection;
     acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719>;
     acdh:isPartOf acdhi:woldan;
@@ -428,42 +416,6 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793/RIIIWE3793_ocr>;
     acdh:isPartOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793>;
     acdh:hasFilename "RIIIWE3793_ocr".
-<https://d-nb.info/gnd/143989405> a acdh:Person;
-    acdh:hasTitle "Mazza, Giovanni Battista"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/143989405>.
-<https://d-nb.info/gnd/1057769584> a acdh:Person;
-    acdh:hasTitle "Rasciotti, Donato"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/1057769584>.
-<https://d-nb.info/gnd/118580973> a acdh:Person;
-    acdh:hasTitle "Mercator, Gerhard"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/118580973>.
-<https://d-nb.info/gnd/118811622> a acdh:Person;
-    acdh:hasTitle "Mercator, Rumold"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/118811622>.
-<https://d-nb.info/gnd/1180407040> a acdh:Person;
-    acdh:hasTitle "Cserny, Joseph Paul"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/1180407040>.
-<https://d-nb.info/gnd/139160647> a acdh:Person;
-    acdh:hasTitle "Toma, Mathias Rudolph"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/139160647>.
-<https://d-nb.info/gnd/118502204> a acdh:Person;
-    acdh:hasTitle "Alt, Rudolf von"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/118502204>.
-<https://d-nb.info/gnd/131881914> a acdh:Person;
-    acdh:hasTitle "Würthle, Friedrich"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/131881914>.
-<https://d-nb.info/gnd/104234520> a acdh:Person;
-    acdh:hasTitle "Gerle, Wolfgang Adolf"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/104234520>.
-<https://d-nb.info/gnd/117620335> a acdh:Person;
-    acdh:hasTitle "Scheda, Joseph von"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/117620335>.
-<https://d-nb.info/gnd/119072149> a acdh:Person;
-    acdh:hasTitle "Hondius, Jodocus"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/119072149>.
-<https://d-nb.info/gnd/117222364> a acdh:Person;
-    acdh:hasTitle "Scherzer, Karl von"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/117222364>.
 <https://id.acdh.oeaw.ac.at/pub-AC00915891> a acdh:Publication;
     acdh:hasTitle "Reise der österreichischen Fregatte Novara um die Erde : in den Jahren 1857, 1858, 1859 unter den Befehlen des Commodore B. von Wüllerstorf-Urbair"@und;
     acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/pub-AC00915891>;
