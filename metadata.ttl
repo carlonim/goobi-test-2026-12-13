@@ -74300,11 +74300,12 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasTitle "RIIIWE3793_0544.xml"@und;
     acdh:isPartOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793/RIIIWE3793_ocr>.
 
-    <https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719>.
-    <https://id.acdh.oeaw.ac.at/pub-AC15562656> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie900>.
-    <https://id.acdh.oeaw.ac.at/pub-AC03648732> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/KIVEU1613126>.
-    <https://id.acdh.oeaw.ac.at/pub-AC11677016> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/GIOEBoh582>.
-    <https://id.acdh.oeaw.ac.at/pub-AC02277058> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3792>.
-    <https://id.acdh.oeaw.ac.at/pub-AC02277055> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3791>.
-    <https://id.acdh.oeaw.ac.at/pub-AC02277063> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793>.
-    <https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54>.
+<https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719>.
+<https://id.acdh.oeaw.ac.at/pub-AC15562656> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie900>.
+<https://id.acdh.oeaw.ac.at/pub-AC03648732> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/KIVEU1613126>.
+<https://id.acdh.oeaw.ac.at/pub-AC11677016> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/GIOEBoh582>.
+<https://id.acdh.oeaw.ac.at/pub-AC02277058> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3792>.
+<https://id.acdh.oeaw.ac.at/pub-AC02277055> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3791>.
+<https://id.acdh.oeaw.ac.at/pub-AC02277063> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793>.
+<https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54>.
+
