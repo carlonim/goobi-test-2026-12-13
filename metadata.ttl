@@ -183,6 +183,65 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasLicense <https://creativecommons.org/publicdomain/mark/1.0/>;
     acdh:hasDate "1601-01-01"^^<http://www.w3.org/2001/XMLSchema#date>;
     acdh:relation <https://id.acdh.oeaw.ac.at/pub-AC13784807>.
+
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master> a acdh:Collection;
+    acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master>;
+    acdh:isPartOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54>;
+    acdh:hasFilename "GLVLWE54_master".
+
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master> acdh:hasCurator acdhi:mcarloni;
+    acdh:hasDepositor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasLicense <https://creativecommons.org/publicdomain/mark/1.0/>;
+    acdh:hasLicensor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasMetadataCreator <https://d-nb.info/gnd/104293357X>;
+    acdh:hasOwner <https://d-nb.info/gnd/104293357X>;
+    acdh:hasRightsHolder acdhi:none;
+    acdh:hasTitle "GLVLWE54_master"@und.
+
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media> a acdh:Collection;
+    acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media>;
+    acdh:isPartOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54>;
+    acdh:hasFilename "GLVLWE54_media".
+
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media> acdh:hasCurator acdhi:mcarloni;
+    acdh:hasDepositor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasLicense <https://creativecommons.org/publicdomain/mark/1.0/>;
+    acdh:hasLicensor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasMetadataCreator <https://d-nb.info/gnd/104293357X>;
+    acdh:hasOwner <https://d-nb.info/gnd/104293357X>;
+    acdh:hasRightsHolder acdhi:none;
+    acdh:hasTitle "GLVLWE54_media"@und.
+
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master/GLVLWE54_master_0001.tif> a acdh:Resource;
+    acdh:hasCategory <http://purl.org/dc/dcmitype/StillImage>;
+    acdh:hasCurator acdhi:mcarloni;
+    acdh:hasDepositor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasFilename "GLVLWE54_master_0001.tif";
+    acdh:hasFormat "image/tiff";
+    acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master/GLVLWE54_master_0001.tif>;
+    acdh:hasLicense <https://creativecommons.org/publicdomain/mark/1.0/>;
+    acdh:hasLicensor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasMetadataCreator <https://d-nb.info/gnd/104293357X>;
+    acdh:hasOwner <https://d-nb.info/gnd/104293357X>;
+    acdh:hasRightsHolder acdhi:none;
+    acdh:hasTitle "GLVLWE54_master_0001.tif"@und;
+    acdh:isPartOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master>.
+
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media/GLVLWE54_media_0001.tif> a acdh:Resource;
+    acdh:hasCategory <http://purl.org/dc/dcmitype/StillImage>;
+    acdh:hasCurator acdhi:mcarloni;
+    acdh:hasDepositor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasFilename "GLVLWE54_media_0001.tif";
+    acdh:hasFormat "image/tiff";
+    acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media/GLVLWE54_media_0001.tif>;
+    acdh:hasLicense <https://creativecommons.org/publicdomain/mark/1.0/>;
+    acdh:hasLicensor <https://d-nb.info/gnd/104293357X>;
+    acdh:hasMetadataCreator <https://d-nb.info/gnd/104293357X>;
+    acdh:hasOwner <https://d-nb.info/gnd/104293357X>;
+    acdh:hasRightsHolder acdhi:none;
+    acdh:hasTitle "GLVLWE54_media_0001.tif"@und;
+    acdh:isPartOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media>.
+
 <https://id.acdh.oeaw.ac.at/woldan/KIVEU1613126> a acdh:Collection;
     acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/KIVEU1613126>;
     acdh:isPartOf acdhi:woldan;
