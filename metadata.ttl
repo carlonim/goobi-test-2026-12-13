@@ -40,7 +40,7 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasRightsHolder acdhi:none;
     acdh:hasLicensor <https://d-nb.info/gnd/104293357X>;
     acdh:hasDepositor <https://d-nb.info/gnd/104293357X>;
-    acdh:hasUrl "https://viewer.acdh.oeaw.ac.at/viewer", "https://www.oeaw.ac.at/forschung/bibliothek-archiv-sammlungen/sammlung-woldan";
+    acdh:hasUrl "https://viewer.acdh.oeaw.ac.at/viewer";
     acdh:hasLifeCycleStatus <https://vocabs.acdh.oeaw.ac.at/archelifecyclestatus/active>;
     acdh:hasRelatedDiscipline <https://vocabs.acdh.oeaw.ac.at/oefosdisciplines/105406>, <https://vocabs.acdh.oeaw.ac.at/oefosdisciplines/505014>;
     acdh:hasCoverageStartDate "1481-01-01"^^<http://www.w3.org/2001/XMLSchema#date>;
