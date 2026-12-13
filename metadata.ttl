@@ -74309,3 +74309,6 @@ acdhi:woldan a acdh:TopCollection;
 <https://id.acdh.oeaw.ac.at/pub-AC02277063> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793>.
 <https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54>.
 
+<https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1178059936>, <https://d-nb.info/gnd/131881914>.
+<https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1050403592>.
+<https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:hasContributor <https://d-nb.info/gnd/104368764>.
