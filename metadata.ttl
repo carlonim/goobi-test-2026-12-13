@@ -4,9 +4,6 @@
 
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
-<https://d-nb.info/gnd/104293357X> a acdh:Organisation;
-    acdh:hasTitle "Österreichische Akademie der Wissenschaften. BAS:IS"@und;
-    acdh:hasIdentifier <https://d-nb.info/gnd/104293357X>.
 <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719> a acdh:Collection;
     acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719>;
     acdh:isPartOf acdhi:woldan;
