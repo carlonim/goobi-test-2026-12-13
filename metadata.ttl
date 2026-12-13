@@ -74312,3 +74312,13 @@ acdhi:woldan a acdh:TopCollection;
 <https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1178059936>, <https://d-nb.info/gnd/131881914>.
 <https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1050403592>.
 <https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:hasContributor <https://d-nb.info/gnd/104368764>.
+
+<https://id.acdh.oeaw.ac.at/woldan/KVBlAM15> acdh:hasSubject "single map"@en, "Karte"@de.
+<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719> acdh:hasSubject "view compilation"@en, "Ansichtenwerk"@de.
+<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie900> acdh:hasSubject "single view"@en, "Ansicht"@de.
+<https://id.acdh.oeaw.ac.at/woldan/KIVEU1613126> acdh:hasSubject "map compilation"@en, "Kartenwerk"@de.
+<https://id.acdh.oeaw.ac.at/woldan/GIOEBoh582> acdh:hasSubject "monograph"@en, "Monographie"@de.
+<https://id.acdh.oeaw.ac.at/woldan/RIIIWE3792> acdh:hasSubject "volume"@en, "Band"@de.
+<https://id.acdh.oeaw.ac.at/woldan/RIIIWE3791> acdh:hasSubject "volume"@en, "Band"@de.
+<https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793> acdh:hasSubject "volume"@en, "Band"@de.
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54> acdh:hasSubject "globe"@en, "Globus"@de.
