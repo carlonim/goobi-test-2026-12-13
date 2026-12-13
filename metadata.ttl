@@ -369,7 +369,7 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasIdentifier <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793>;
     acdh:isPartOf acdhi:woldan;
     acdh:hasFilename "RIIIWE3793";
-    acdh:hasTitle "Atlas Sive Cosmographicæ Meditationes De Fabrica Mvndi Et Fabricati Figvra"@la;
+    acdh:hasTitle "Reise der österreichischen Fregatte Novara um die Erde Beschreibender Theil ; 3. Band mit XI Karten, IX Beilagen und 81 Holzschnitten : in den Jahren 1857, 1858, 1859 unter den Befehlen des Commodore B. von Wüllerstorf-Urbair"@de;
     acdh:hasMetadataCreator <https://d-nb.info/gnd/1103248715>;
     acdh:hasOwner <https://d-nb.info/gnd/104293357X>;
     acdh:hasRightsHolder acdhi:none;
