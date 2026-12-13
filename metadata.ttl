@@ -29,7 +29,7 @@ acdhi:woldan a acdh:TopCollection;
     acdh:hasIdentifier acdhi:woldan;
     acdh:hasTitle "Woldan Collection"@en;
     acdh:hasDescription "Digital reproductions of selected Objects from the Woldan Collection at the library of the Austrian Academy of Sciences.\nThe Woldan Collection is the estate of the Viennese lawyer and private scholar Erich Woldan, which was bequested to the OeAW in 1989, comprises approximately 11,000 titles in around 20,000 volumes or individual sheets from the late 15th to the early 20th century. In addition to maps, atlases, globes and views, this collection, which is exceptional in terms of the history of science, also contains specialist geographical literature and old legal writings and documents."@en;
-    acdh:hasSubject "Historical geography"@en, "Historical maps"@en, "Historical atlases"@en, "Historical views"@en, "Voyages and travels"@en, "Legal history"@en;
+    acdh:hasSubject "historical geography"@en, "historical maps"@en, "historical atlases"@en, "historical views"@en, "voyages and travels"@en, "legal history"@en;
     acdh:hasCurator acdhi:mcarloni;
     acdh:hasContact <https://d-nb.info/gnd/104293357X>;
     acdh:hasMetadataCreator <https://d-nb.info/gnd/1103248715>;
