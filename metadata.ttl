@@ -79662,3 +79662,13 @@ acdhi:woldan a acdh:TopCollection;
 <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793/RIIIWE3793_ocr/RIIIWE3793_0543.xml> acdh:hasNextItem <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793/RIIIWE3793_ocr/RIIIWE3793_0544.xml>.
 <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master> acdh:hasNextItem <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_master/GLVLWE54_master_0001.tif>.
 <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media> acdh:hasNextItem <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media/GLVLWE54_media_0001.tif>.
+
+<https://id.acdh.oeaw.ac.at/woldan/KVBlAM15/KVBlAM15_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719/AVBlOEVie151719_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie900/AVBlOEVie900_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/KIVEU1613126/KIVEU1613126_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/GIOEBoh582/GIOEBoh582_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/RIIIWE3792/RIIIWE3792_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/RIIIWE3791/RIIIWE3791_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793/RIIIWE3793_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
+<https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media> acdh:hasOaiSet <https://vocabs.acdh.oeaw.ac.at/archeoaisets/kulturpool>; acdh:hasTag "TEXT"@en.
