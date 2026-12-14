@@ -74386,7 +74386,7 @@ acdhi:woldan a acdh:TopCollection;
 <https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:isSourceOf <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54/GLVLWE54_media>.
 
 <https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1178059936>, <https://d-nb.info/gnd/131881914>.
-<https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1050403592>.
+<https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasContributor <https://d-nb.info/gnd/1050403592>, <http://d-nb.info/gnd/131881914>, <https://d-nb.info/gnd/1178059936>.
 <https://id.acdh.oeaw.ac.at/pub-AC13784807> acdh:hasContributor <https://d-nb.info/gnd/104368764>.
 
 <https://id.acdh.oeaw.ac.at/woldan/KVBlAM15> acdh:hasSubject "single map"@en, "Karte"@de.
