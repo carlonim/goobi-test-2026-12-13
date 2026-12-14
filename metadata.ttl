@@ -74399,9 +74399,9 @@ acdhi:woldan a acdh:TopCollection;
 <https://id.acdh.oeaw.ac.at/woldan/RIIIWE3793> acdh:hasSubject "volume"@en, "Band"@de.
 <https://id.acdh.oeaw.ac.at/woldan/GLVLWE54> acdh:hasSubject "globe"@en, "Globus"@de.
 
-<https://id.acdh.oeaw.ac.at/woldan/KVBlAM15> acdh:hasNote "Date is inferred and uncertain."@en, "Datum abgeleitet und unsicher."@de.
+<https://id.acdh.oeaw.ac.at/woldan/KVBlAM15> acdh:hasDescription "Date is inferred and uncertain."@en, "Datum abgeleitet und unsicher."@de.
 <https://id.acdh.oeaw.ac.at/pub-AC16327653> acdh:hasDescription "Date is inferred and uncertain."@en, "Datum abgeleitet und unsicher."@de.
-<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719> acdh:hasNote "Date is inferred and uncertain."@en, "Datum abgeleitet und unsicher."@de.
+<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie151719> acdh:hasDescription "Date is inferred and uncertain."@en, "Datum abgeleitet und unsicher."@de.
 <https://id.acdh.oeaw.ac.at/pub-AC15288189> acdh:hasDescription "Date is inferred and uncertain."@en, "Datum abgeleitet und unsicher."@de.
-<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie900> acdh:hasNote "Date is inferred."@en, "Datum ist abgeleitet."@de.
+<https://id.acdh.oeaw.ac.at/woldan/AVBlOEVie900> acdh:hasDescription "Date is inferred."@en, "Datum ist abgeleitet."@de.
 <https://id.acdh.oeaw.ac.at/pub-AC15562656> acdh:hasDescription "Date is inferred."@en, "Datum ist abgeleitet."@de.
